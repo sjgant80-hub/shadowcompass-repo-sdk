@@ -1,0 +1,24 @@
+{
+  "name": "@ai-native-solutions/shadowcompass-repo-sdk",
+  "version": "1.0.0",
+  "description": "shadowcompass-repo SDK · sovereign single-file library extracted from shadowcompass-repo/index.html",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src", "docs", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/",
+    "smoke": "node examples/smoke.js"
+  },
+  "keywords": ["shadowcompass-repo", "sdk", "sovereign", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/shadowcompass-repo-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/shadowcompass-repo-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
